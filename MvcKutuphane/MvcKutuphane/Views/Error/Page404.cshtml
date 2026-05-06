@@ -1,0 +1,129 @@
+﻿@{
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>404 - Sayfa Bulunamadı</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .error-code {
+            font-size: 120px;
+            font-weight: bold;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .message {
+            font-size: 22px;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .desc {
+            margin-top: 10px;
+            opacity: 0.7;
+        }
+
+        .btn-home {
+            margin-top: 30px;
+            padding: 12px 28px;
+            border-radius: 30px;
+            background: white;
+            color: #2a5298;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            .btn-home:hover {
+                background: #f1f1f1;
+            }
+
+        /* Floating animation */
+        @@keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        /* Background bubbles */
+        .bubble {
+            position: absolute;
+            bottom: -100px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            animation: rise 10s infinite ease-in;
+        }
+
+        @@keyframes rise {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 0.5;
+            }
+
+            100% {
+                transform: translateY(-120vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="bubble" style="left:10%; width:40px; height:40px; animation-duration:8s;"></div>
+<div class="bubble" style="left:25%; width:60px; height:60px; animation-duration:12s;"></div>
+<div class="bubble" style="left:40%; width:20px; height:20px; animation-duration:6s;"></div>
+<div class="bubble" style="left:60%; width:50px; height:50px; animation-duration:10s;"></div>
+<div class="bubble" style="left:75%; width:30px; height:30px; animation-duration:9s;"></div>
+
+<div class="container">
+<img src="https://cdn-icons-png.flaticon.com/512/2748/2748558.png"
+             alt="404"
+             style="width:120px; margin-bottom:20px; animation: float 4s infinite;" />
+
+        <div class="error-code">404</div>
+
+        <div class="message">Sayfa Bulunamadı</div>
+
+        <div class="desc">
+            Aradığınız sayfa mevcut değil veya kaldırılmış olabilir.
+        </div>
+
+        <a href="@Url.Action("GirisYap","Login")" class="btn-home">
+            Ana Sayfaya Dön
+        </a>
+
+    </div>
+
+</body>
+</html>
+

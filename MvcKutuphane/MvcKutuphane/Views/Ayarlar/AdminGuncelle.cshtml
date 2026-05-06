@@ -1,0 +1,29 @@
+﻿@model MvcKutuphane.Models.Entity.TBLADMIN
+@{
+    ViewBag.Title = "AdminGuncelle";
+    Layout = "~/Views/Shared/Layout.cshtml";
+}
+
+@using (Html.BeginForm("AdminGuncelle", "Ayarlar", FormMethod.Post))
+{
+    <div class="form-group">
+
+        @Html.HiddenFor(k => k.ID)
+
+        <label>Kullanıcı</label>
+        @Html.TextBoxFor(k => k.Kullanici, new { @class = "form-control" })
+        <br />
+
+        <label>Şifre</label>
+        @Html.TextBoxFor(k => k.Sifre, new { @class = "form-control" })
+        <br />
+
+        <label>Yetki</label>
+        @Html.TextBoxFor(k => k.Yetki, new { @class = "form-control" })
+
+    </div>
+
+    <br />
+
+    <button class="btn btn-warning">Güncelle</button>
+}

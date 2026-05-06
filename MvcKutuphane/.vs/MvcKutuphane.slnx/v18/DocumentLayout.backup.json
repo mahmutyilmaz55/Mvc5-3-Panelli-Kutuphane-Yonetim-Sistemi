@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|c:\\users\\pc\\source\\repos\\mvckutuphane\\mvckutuphane\\controllers\\kitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\controllers\\kitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|c:\\users\\pc\\source\\repos\\mvckutuphane\\mvckutuphane\\views\\kitap\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\kitap\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|c:\\users\\pc\\source\\repos\\mvckutuphane\\mvckutuphane\\views\\kitap\\kitapgetir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\kitap\\kitapgetir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|c:\\users\\pc\\source\\repos\\mvckutuphane\\mvckutuphane\\views\\panelim\\kitaplarim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\panelim\\kitaplarim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\views\\vitrin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\vitrin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\controllers\\vitrincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\controllers\\vitrincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\views\\kayitol\\kayit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\kayitol\\kayit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\mvckutuphane\\controllers\\panelimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F72CC-BA3C-4049-9182-5F6103E64563}|MvcKutuphane\\MvcKutuphane.csproj|solutionrelative:mvckutuphane\\controllers\\panelimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KitapController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\KitapController.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Controllers\\KitapController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\KitapController.cs",
+              "RelativeToolTip": "MvcKutuphane\\Controllers\\KitapController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T00:40:18.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Kitap\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\Kitap\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Kitap\\Index.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\Kitap\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T00:35:46.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KitapGetir.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Kitap\\KitapGetir.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\Kitap\\KitapGetir.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Kitap\\KitapGetir.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\Kitap\\KitapGetir.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T00:34:58.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kitaplarim.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Panelim\\Kitaplarim.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\Panelim\\Kitaplarim.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Panelim\\Kitaplarim.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\Panelim\\Kitaplarim.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:42:23.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "MvcKutuphane\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:29:43.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Models\\Class1.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Models\\Class1.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Models\\Class1.cs",
+              "RelativeToolTip": "MvcKutuphane\\Models\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:27:13.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "vitrinController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\vitrinController.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Controllers\\vitrinController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\vitrinController.cs",
+              "RelativeToolTip": "MvcKutuphane\\Controllers\\vitrinController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:26:41.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\vitrin\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\vitrin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\vitrin\\Index.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\vitrin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:26:24.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Kayit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\KayitOl\\Kayit.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\KayitOl\\Kayit.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\KayitOl\\Kayit.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\KayitOl\\Kayit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:15:46.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PanelimController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\PanelimController.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Controllers\\PanelimController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\PanelimController.cs",
+              "RelativeToolTip": "MvcKutuphane\\Controllers\\PanelimController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:14:27.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "MvcKutuphane\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:15:35.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Shared\\Layout.cshtml",
+              "RelativeDocumentMoniker": "MvcKutuphane\\Views\\Shared\\Layout.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\MvcKutuphane\\MvcKutuphane\\Views\\Shared\\Layout.cshtml",
+              "RelativeToolTip": "MvcKutuphane\\Views\\Shared\\Layout.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAGQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T12:15:12.023Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

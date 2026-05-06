@@ -1,0 +1,21 @@
+﻿@model MvcKutuphane.Models.Entity.TBLPERSONEL
+@{
+    ViewBag.Title = "PersonelGetir";
+    Layout = "~/Views/Shared/Layout.cshtml";
+}
+
+@using (Html.BeginForm("PersonelGuncelle", "Personel", FormMethod.Post))
+{
+   <div style="margin-bottom:15px">
+       @Html.LabelFor(x => x.ID)
+       @Html.TextBoxFor(x => x.ID, new { @class = "form-control" })
+       <br />
+       @Html.LabelFor(x => x.PERSONEL)
+       @Html.TextBoxFor(x => x.PERSONEL, new { @class = "form-control" })
+       <br />
+   </div>
+   <div>
+       <button class="btn btn-warning">Personel Bilgilerini Güncelle</button>
+   </div>
+    
+}
